@@ -1,0 +1,115 @@
+<resources>
+    <string name="app_name">BanglaScribe</string>
+    <string name="tagline_offline">100% Offline · TinyASR (bn)</string>
+
+    <!-- Notification channel for optional download progress -->
+    <string name="notif_channel_downloads_name">Model Downloads</string>
+    <string name="notif_channel_downloads_desc">Progress alerts while downloading the offline TinyASR Bangla model pack.</string>
+    <string name="notif_download_title">Downloading TinyASR Bangla</string>
+    <string name="notif_download_verifying">Verifying SHA-256 integrity…</string>
+    <string name="notif_download_complete">TinyASR Bangla model is ready offline</string>
+    <string name="notif_download_failed">Model download failed</string>
+
+    <!-- Model states -->
+    <string name="model_card_title">TinyASR Bangla Pack</string>
+    <string name="model_state_not_installed">Not Installed</string>
+    <string name="model_state_downloading">Downloading (%1$d%%)</string>
+    <string name="model_state_verifying">Verifying</string>
+    <string name="model_state_ready">Ready</string>
+    <string name="model_state_update">Update Available</string>
+    <string name="model_state_error">Error</string>
+    <string name="model_download_cta">Download Model (~34 MB)</string>
+    <string name="model_update_cta">Update Model</string>
+    <string name="model_retry_cta">Retry Download</string>
+    <string name="model_pause_cta">Pause</string>
+    <string name="model_resume_cta">Resume</string>
+    <string name="model_cancel_cta">Cancel</string>
+    <string name="model_delete_cta">Delete Model</string>
+    <string name="model_delete_confirm_title">Delete Bangla Model?</string>
+    <string name="model_delete_confirm_body">This removes the offline TinyASR Bangla checkpoint from internal storage and stops any active transcription session. You can re-download it anytime.</string>
+    <string name="model_metered_warning_title">Mobile Data Warning</string>
+    <string name="model_metered_warning_body">You are currently on a metered/cellular connection. The TinyASR Bangla pack is approximately 34 MB. Continue downloading now?</string>
+
+    <!-- Live transcription controls & statuses -->
+    <string name="action_start_transcribe">Start Live Transcribe</string>
+    <string name="action_stop_transcribe">Stop Transcribing</string>
+    <string name="action_start_blocked_hint">Download and verify the Bangla model first to enable live transcription.</string>
+    <string name="status_model_loaded">Model Loaded</string>
+    <string name="status_model_unloaded">Model Unloaded</string>
+    <string name="status_loading_model">Loading Model…</string>
+    <string name="status_listening">Listening</string>
+    <string name="status_transcribing">Transcribing</string>
+    <string name="status_idle">Standby</string>
+    <string name="status_silence_gated">Quiet</string>
+    <string name="status_latency_format">%1$d ms</string>
+    <string name="status_latency_placeholder">— ms</string>
+    <string name="status_native_missing">No Native Lib</string>
+
+    <!-- Transcript actions -->
+    <string name="action_copy">Copy</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_import_wav">.wav</string>
+    <string name="action_export_txt">Export .txt</string>
+    <string name="action_export_srt">Export .srt</string>
+    <string name="action_settings">Model &amp; Audio Settings</string>
+    <string name="action_close">Close</string>
+    <string name="action_save">Save</string>
+    <string name="action_continue">Continue</string>
+
+    <!-- Empty states & tips -->
+    <string name="empty_transcript_title">বাংলা লাইভ ট্রান্সক্রিপ্ট</string>
+    <string name="empty_transcript_subtitle_ready">Tap Start Live Transcribe and speak in Bangla, or tap .wav to transcribe an offline audio file.</string>
+    <string name="empty_transcript_subtitle_unready">Download the ~34 MB TinyASR Bangla pack above to unlock zero-cloud speech recognition.</string>
+    <string name="no_mic_signal_title">মাইক্রোফোন থেকে কোনো শব্দ আসছে না</string>
+    <string name="no_mic_signal_body">No audio signal detected (-96 dBFS). Google AI Studio\'s browser tester often does not forward your real microphone into the virtual device. Install the APK on an Android phone to speak live, or tap .wav above to test TinyASR offline with a Bangla audio file.</string>
+    <string name="label_partial">LIVE</string>
+    <string name="label_final">FINAL</string>
+
+    <!-- Permissions -->
+    <string name="perm_mic_denied">Microphone permission is required for live Bangla transcription.</string>
+    <string name="perm_mic_rationale_title">Microphone Access</string>
+    <string name="perm_mic_rationale_body">BanglaScribe records 16 kHz PCM audio locally to transcribe speech on-device. Audio is never uploaded or stored to the cloud.</string>
+    <string name="native_missing_banner_title">Rust JNI Library Not Bundled</string>
+    <string name="native_missing_banner_body">The model pack is verified and audio capture + VAD work locally, but libtinyasr_jni.so is not yet compiled into app/src/main/jniLibs/. Run rust-tinyasr/build-android.sh with the Android NDK to enable native Bangla decoding.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Engine &amp; Model Settings</string>
+    <string name="settings_section_model">Model Source &amp; Integrity</string>
+    <string name="settings_url_label">Model URL (.tzf.gz or .tzf)</string>
+    <string name="settings_sha256_label">Expected SHA-256 (optional)</string>
+    <string name="settings_sha256_hint">64-char hex checksum to enforce verification</string>
+    <string name="settings_check_update">Check for Model Update</string>
+    <string name="settings_section_network">Download &amp; Notifications</string>
+    <string name="settings_metered_toggle">Warn on metered / mobile data</string>
+    <string name="settings_metered_desc">Ask before downloading the ~34 MB pack on cellular</string>
+    <string name="settings_notif_toggle">Show download notification</string>
+    <string name="settings_notif_desc">Post foreground progress alerts during download</string>
+    <string name="settings_section_audio">Audio Pipeline &amp; VAD</string>
+    <string name="settings_vad_label">VAD Energy Threshold</string>
+    <string name="settings_autoscroll_toggle">Auto-scroll live transcript</string>
+    <string name="settings_storage_label">Internal Storage</string>
+    <string name="settings_runtime_label">Native Runtime</string>
+
+    <!-- Feedback -->
+    <string name="msg_copied">Transcript copied to clipboard</string>
+    <string name="msg_cleared">Transcript cleared</string>
+    <string name="msg_exported_txt">Exported .txt transcript</string>
+    <string name="msg_exported_srt">Exported .srt subtitles</string>
+    <string name="msg_export_failed">Failed to export file</string>
+    <string name="msg_model_deleted">Bangla model deleted</string>
+    <string name="msg_nothing_to_export">No transcript segments yet</string>
+    <string name="msg_settings_saved">Settings saved</string>
+    <string name="msg_update_up_to_date">Model is up to date</string>
+    <string name="msg_update_available">A newer TinyASR model version is available</string>
+    <string name="msg_update_check_failed">Could not reach model server to check updates</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_settings">Open engine and model settings</string>
+    <string name="cd_waveform">Live microphone amplitude waveform</string>
+    <string name="cd_start_stop">Start or stop live transcription</string>
+    <string name="cd_copy">Copy transcript text</string>
+    <string name="cd_clear">Clear transcript</string>
+    <string name="cd_export_txt">Export transcript as plain text</string>
+    <string name="cd_export_srt">Export transcript as SRT subtitles</string>
+    <string name="cd_offline_shield">Offline processing active</string>
+</resources>

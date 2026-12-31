@@ -1,0 +1,6 @@
+{
+  "name": "BanglaScribe",
+  "description": "100% offline real-time Live Bangla Transcriber powered by TinyASR with built-in in-app model downloading and integrity verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

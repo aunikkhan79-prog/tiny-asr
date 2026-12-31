@@ -1,0 +1,21 @@
+[package]
+name = "tinyasr_jni"
+version = "0.2.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "Zero-dependency Android JNI bridge embedding Telegram's TinyASR Rust runtime (Bangla bn INT4)"
+
+[lib]
+name = "tinyasr_jni"
+crate-type = ["cdylib"]
+
+[dependencies]
+tinyasr = { path = "vendor-tinyasr" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+# Keep unwind enabled so catch_unwind at the JNI boundary prevents aborting the Android JVM.
+panic = "unwind"
